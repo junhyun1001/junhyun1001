@@ -15,4 +15,4 @@
 - 새로운 기술을 만나도 핵심 개념부터 차근차근 학습하고 실무에 빠르게 적용합니다.  
 - 팀과 협업하며 소통하고 최적의 해결책을 찾아 프로젝트 성공에 기여하는 백엔드 개발자를 목표로 합니다.
 
-[![junhyun1001's GitHub stats](https://github-readme-stats.vercel.app/api?username=junhyun1001)](https://github.com/anuraghazra/github-readme-stats)
+[![junhyun1001's GitHub stats](https://github-readme-stats.vercel.app/api?username=junhyun1001)](https://github.com/junhyun1001)
